@@ -1,0 +1,38 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "headerImage": "",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "ArtView",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Unified **iOS 12 Lock Screen** replacing Speculum with a bold clock/date header and a customizable **foobar2000-style Now Playing view** when artwork is active.\n\n### Features\n- Native 2-page swipe: **Normal Lock Screen (Left)** ↔ **ArtView (Center)** ↔ **Camera (Right)**\n- **`.fbskin` support & built-in installer** (bring your own skins)\n- **Disable Stock Media Player** toggle & **Axon layout compatibility**\n- Full Settings panel (**Settings → ArtView**) with live reload\n- Universal via `MediaRemote.framework`\n\n### Compatibility\n- iOS 12.0 – 12.5.8 (`arm64`, rootful `iphoneos-arm`)\n\n### Credits\n- Created by **tenchiift**. 100% original code and assets."
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial public release\n- Clean stripped release build with debug logging disabled\n- Unified Lock Screen, `.fbskin` engine, native 2-page swipe, and Axon 90pt fix"
+        }
+      ]
+    }
+  ]
+}

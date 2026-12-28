@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArtView</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #000;
+      color: #f2f2f2;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      padding: 20px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 520px; margin: 0 auto; }
+    h1 { font-size: 26px; font-weight: 800; }
+    .ver { color: #888; font-size: 13px; margin-bottom: 18px; }
+    .section {
+      background: #0e0e0e;
+      border: 1px solid #242424;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.6px; color: #8c8c8c; margin-bottom: 10px; }
+    ul { padding-left: 18px; font-size: 14px; color: #d8d8d8; }
+    li { margin-bottom: 6px; }
+    a { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>ArtView</h1>
+    <div class="ver">v1.0.0 &middot; iOS 12.0 &ndash; 12.5.8 (arm64, rootful)</div>
+
+    <div class="section">
+      <h2>Description</h2>
+      <p style="font-size:14px;color:#d8d8d8;">
+        Unified iOS 12 Lock Screen replacing Speculum with a bold clock/date header and a customizable foobar2000-style Now Playing view when artwork is active.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Features</h2>
+      <ul>
+        <li>Native 2-page horizontal swipe: Normal Lock Screen (left) &harr; ArtView (center) &harr; Camera (right).</li>
+        <li>Supports <code>.fbskin</code> themes with a built-in Settings skin importer (bring your own skins).</li>
+        <li>Disable Stock Media Player option &amp; Axon layout compatibility (prevents vertical icon stretching).</li>
+        <li>Universal <code>MediaRemote.framework</code> support (foobar2000, Apple Music, Spotify, etc.).</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Changelog</h2>
+      <ul>
+        <li><strong>1.0.0:</strong> Initial public release. Debug logging disabled, stripped release binary.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Credits</h2>
+      <p style="font-size:13px;color:#a0a0a0;">
+        Created by tenchiift. 100% original code and assets.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

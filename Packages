@@ -1,0 +1,19 @@
+Package: com.tenchii.artview
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: tenchiift
+Installed-Size: 228
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 12.0)
+Filename: ./debs/com.tenchii.artview_1.0.0_iphoneos-arm.deb
+Size: 39636
+MD5sum: 7d7f4f3a9f13a6f230fc486145ab9046
+SHA1: 2fc33b30eaf06276830d7cf7bba9d412eb1dd3c3
+SHA256: 3b59ce67e6fd3191a414a2270ad69d5ead52f949a5d0bd4dd2b7795eec83654d
+Section: Tweaks
+Homepage: https://github.com/tenchiift/ArtView
+Description: Unified iOS 12 Lock Screen replacing Speculum with a bold clock/date header and foobar2000-style .fbskin Now Playing view, native 2-page swipe, Settings panel, and Axon layout compatibility.
+Author: tenchiift
+Depiction: https://tenchiift.github.io/depictions/artview.html
+Name: ArtView
+Sileodepiction: https://tenchiift.github.io/depictions/artview.json
+
