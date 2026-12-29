@@ -1,0 +1,38 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "headerImage": "",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Lyra",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "A lightweight, live **Home Screen layout editor** for iOS 12+. Zero blur, built with Theos & Logos so it stays snappy even on iPhone 5s.\n\n### Features\n- **Draggable Live Editor Popup** — triple-tap empty wallpaper to toggle; remembers its exact position\n- **4 target modes**: Global → Page N → Dock → Folder\n- Live sliders for `Rows`, `Columns`, `Icon Scale`, `Icon Alpha`, `Insets`, `Spacing X/Y`, `Offset X/Y`, `Label Size`, `Card Alpha`, and `Card Radius`\n- **Sticky Welcome Text** — tap directly on the Home Screen to edit inline; auto-fades during Spotlight and Today View\n- **Lightweight Grid Card** — solid translucent card with zero blur cost\n- Clean Settings pane (**Settings → Lyra**)\n\n### Compatibility\n- Tested on iPhone 5s — iOS 12.5.8 (`arm64`, rootful `iphoneos-arm`)\n- Conflicts with `me.lau.atria`, `com.irepo.boxy4`, and `me.kritanta.homepluspro`\n\n### Credits\n- Created by **tenchiift**. [Source on GitHub](https://github.com/tenchiift/Lyra)."
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial public release\n- Clean stripped release build with debug logging disabled\n- Draggable live Home Screen editor, 4 target modes, sticky inline welcome text, and zero-blur grid card"
+        }
+      ]
+    }
+  ]
+}

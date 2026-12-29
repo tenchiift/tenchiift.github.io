@@ -1,2 +1,3 @@
 debs/*.deb
+!debs/com.tenchii.lyra_*.deb
 .DS_Store
