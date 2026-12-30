@@ -1,3 +1,22 @@
+Package: com.tenchii.artview
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: tenchiift
+Installed-Size: 248
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 12.0)
+Filename: ./debs/com.tenchii.artview_1.0.0_iphoneos-arm.deb
+Size: 52622
+MD5sum: 94c0c239520eea7473f65eebbf4d8bb3
+SHA1: b0c50f87521ba156df318d0935e88be3ed6381c1
+SHA256: 777e94005b661f4abee746db664af49c0657d0007504ed9235588514bb221fb1
+Section: Tweaks
+Homepage: https://github.com/tenchiift/ArtView
+Description: Unified iOS 12 Lock Screen replacing Speculum with a bold clock/date header and foobar2000-style .fbskin Now Playing view, native 2-page swipe, Settings panel, and Axon layout compatibility.
+Author: tenchiift
+Depiction: https://tenchiift.github.io/depictions/artview.html
+Name: ArtView
+Sileodepiction: https://tenchiift.github.io/depictions/artview.json
+
 Package: com.tenchii.lyra
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -17,4 +36,22 @@ Author: tenchii
 Depiction: https://tenchiift.github.io/depictions/lyra.html
 Name: Lyra
 Sileodepiction: https://tenchiift.github.io/depictions/lyra.json
+
+Package: com.tenchii.reticalive
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: tenchiift
+Installed-Size: 16316
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 12.0)
+Filename: ./debs/com.tenchii.reticalive_1.0.0_iphoneos-arm.deb
+Size: 5197964
+MD5sum: 30a91aaed66e4eb6e242208733a31610
+SHA1: dd87946bd05acabc0cb3e2ec251b97cea695eb38
+SHA256: 108d76246714f5d3dde17c29a4f3f532cd03a9533eb7e03084a3dcb7d7308f88
+Section: Tweaks
+Description: Clean, zero-flicker Lock Screen clock customizer with iOS 26-style live on-screen editing and wallpaper blur.
+Author: tenchiift
+Depiction: https://tenchiift.github.io/depictions/tick.html
+Name: Tick
+Sileodepiction: https://tenchiift.github.io/depictions/tick.json
 

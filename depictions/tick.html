@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tick</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #000;
+      color: #f2f2f2;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      padding: 20px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 520px; margin: 0 auto; }
+    h1 { font-size: 26px; font-weight: 800; }
+    .ver { color: #888; font-size: 13px; margin-bottom: 18px; }
+    .section {
+      background: #0e0e0e;
+      border: 1px solid #242424;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.6px; color: #8c8c8c; margin-bottom: 10px; }
+    ul { padding-left: 18px; font-size: 14px; color: #d8d8d8; }
+    li { margin-bottom: 6px; }
+    a { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Tick</h1>
+    <div class="ver">v1.0.0 &middot; iOS 12+ (arm64, rootful)</div>
+
+    <div class="section">
+      <h2>Description</h2>
+      <p style="font-size:14px;color:#d8d8d8;">
+        Clean, zero-flicker Lock Screen clock customizer for iOS 12+ with iOS 26-style live on-screen editing, drag-to-resize, shortform date, and wallpaper blur.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Features</h2>
+      <ul>
+        <li><strong>Triple-tap the clock</strong> to open the full-width Live Editor (locks Lock Screen swipe-up while editing).</li>
+        <li><strong>PiP-style hide panel:</strong> swipe left/right to tuck the toolbar into an edge tab while customizing.</li>
+        <li><strong>Drag-to-resize &amp; pinch-to-resize:</strong> pull the bottom pill handle on the selection box (capped at half-screen / 260pt).</li>
+        <li><strong>7 font styles</strong> with Eastern &amp; Urdu numeral variants, 8 color swatches, auto drop shadow on light colors, and Alpha slider.</li>
+        <li><strong>Shortform date (<code>Tue 9 Jan</code>)</strong> above the clock with Bold toggle, Date-Clock Gap slider, and Left/Center/Right alignment.</li>
+        <li><strong>Wallpaper Blur slider</strong> (0&ndash;100%, behind the clock only, 0% GPU cost when off) and automatic &ldquo;Charged&rdquo; subtitle hiding.</li>
+        <li><strong>Axon &amp; notification clearance</strong> that follows the bottom edge cleanly with zero flickering.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Compatibility</h2>
+      <p style="font-size:13px;color:#d8d8d8;">
+        Tested on iPhone 5s &mdash; iOS 12.5.8 (<code>arm64</code>, rootful <code>iphoneos-arm</code>). Optimized with early-return dirty checks, cached legibility settings, and lazy font loading.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Changelog</h2>
+      <ul>
+        <li><strong>1.0.0:</strong> Initial free release. Clean stripped build with debug logging disabled.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Credits</h2>
+      <p style="font-size:13px;color:#a0a0a0;">
+        Created by tenchiift.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "headerImage": "",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Tick",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Clean, zero-flicker **Lock Screen clock customizer** for iOS 12+ with iOS 26-style live on-screen editing and wallpaper blur.\n\n### Features\n- **Triple-tap the clock** to open the Live Editor (locks swipe-up unlock while editing)\n- **PiP-style hide panel**: swipe left/right to tuck into an edge tab\n- **Drag-to-resize & pinch-to-resize** via the bottom pill handle (max half-screen / 260pt)\n- **7 font styles** with Eastern & Urdu variants, 8 color swatches, auto drop shadow on light colors, and Alpha slider\n- **Shortform date (`Tue 9 Jan`)** with Bold toggle, Date-Clock Gap slider, and Left/Center/Right alignment\n- **Wallpaper Blur** (0–100%, behind the clock only, zero GPU cost at 0%)\n- Clean **Axon & notification clearance** with zero flickering\n\n### Compatibility\n- Tested on iPhone 5s — iOS 12.5.8 (`arm64`, rootful `iphoneos-arm`)\n- Optimized for A7 / 1GB RAM devices (lazy font loading, cached legibility settings, early-return dirty checks)\n\n### Credits\n- Created by **tenchiift**."
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial free release\n- Clean stripped build with debug logging disabled\n- Live Lock Screen editor, PiP hide panel, drag-to-resize, shortform date, and wallpaper blur"
+        }
+      ]
+    }
+  ]
+}
