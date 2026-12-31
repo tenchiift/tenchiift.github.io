@@ -55,3 +55,22 @@ Depiction: https://tenchiift.github.io/depictions/tick.html
 Name: Tick
 Sileodepiction: https://tenchiift.github.io/depictions/tick.json
 
+Package: com.tenchii.slinder
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: tenchiift
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, org.thebigboss.libcolorpicker, firmware (>= 12.0)
+Conflicts: org.fwdr.sonus, es.ubikstyl.sonus12, hi.my.name.is.ubik.sonus13
+Filename: ./debs/com.tenchii.slinder_1.0.0_iphoneos-arm.deb
+Size: 28994
+MD5sum: 2672f449128501d553d08e74c1512282
+SHA1: 2de1dae82360af4908cabbd3daa68c83d8cf375a
+SHA256: c62a141365e71883ebac33bce28e25cea16da70655c252c4769f7572486c4f9f
+Section: Tweaks
+Description: Customizable minimal volume HUD for iOS 12 with Normal, Side, and compact Status Bar modes.
+Author: tenchiift
+Depiction: https://tenchiift.github.io/depictions/slinder.html
+Name: Slinder
+Sileodepiction: https://tenchiift.github.io/depictions/slinder.json
+

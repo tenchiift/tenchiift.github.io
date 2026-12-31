@@ -1,0 +1,38 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "headerImage": "",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Slinder",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Customizable minimal **volume HUD** for iOS 12 with **Normal**, **Side**, and compact **Status Bar** modes.\n\n### Features\n- **3 HUD Modes**: Normal horizontal card, Side vertical bar, and compact Status Bar HUD (keeps Time & Battery visible)\n- **Adaptive Status Bar Color**: Automatically matches light/white or dark status bars across SpringBoard and apps\n- **Shadow Opacity Slider**: Fine-tune shadow opacity for crisp readability on any background\n- **Cross-Process Sync**: Instant kernel Darwin bitmask sync hides app status bar items cleanly without flicker\n- **Lock Screen Support**: Works reliably on Lock Screen, Home Screen, and inside apps\n- **Full Settings**: `libcolorpicker` colors, blur/overlay, positioning, indicators, animations, OLED mode, haptics, and JSON preset import/export\n\n### Compatibility\n- Tested on iOS 12.5.8 (`arm64`, rootful `iphoneos-arm`)\n- Requires `mobilesubstrate`, `preferenceloader`, and `org.thebigboss.libcolorpicker`\n- Conflicts with `org.fwdr.sonus`, `es.ubikstyl.sonus12`, and `hi.my.name.is.ubik.sonus13`"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial public release for iOS 12 rootful (`iphoneos-arm`)\n- Clean stripped release build with debug logging disabled\n- Normal, Side, and compact Status Bar modes with adaptive colors and shadow opacity control"
+        }
+      ]
+    }
+  ]
+}
