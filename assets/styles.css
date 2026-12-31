@@ -16,6 +16,9 @@
   --accent-label: #f9a8d4;
   --accent-text: #0d1017;
   --accent-soft: rgba(249, 168, 212, 0.14);
+  --btn-border: #db2777;
+  --btn-lip: #be185d;
+  --btn-sec-lip: #32323a;
   --focus-ring: #db2777;
   --shadow-card: 0 24px 70px -28px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.1);
   --radius-sm: 10px;
@@ -44,6 +47,9 @@
   --accent-label: #be185d;
   --accent-text: #0d1017;
   --accent-soft: rgba(219, 39, 119, 0.1);
+  --btn-border: #0d1017;
+  --btn-lip: #0d1017;
+  --btn-sec-lip: #c5cad6;
   --focus-ring: #db2777;
   --shadow-card: 0 18px 44px -24px rgba(13, 16, 23, 0.18);
 }
@@ -164,6 +170,87 @@ h3,
   font-family: var(--font-display);
 }
 
+/* Full Solid Pink Navbar (Option 02 + Tactile 3D Pill Buttons) */
+.pink-nav {
+  position: relative;
+  z-index: 100;
+  background: var(--accent);
+  color: #000000;
+  border-bottom: 2px solid #ffffff;
+}
+
+[data-theme="light"] .pink-nav {
+  border-bottom: 2px solid #0d1017;
+}
+
+.pink-nav-inner {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 10px;
+  min-height: 60px;
+  padding: 10px 24px;
+}
+
+.pink-nav-center {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 10px;
+}
+
+.pink-nav a,
+.pink-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 15px;
+  background: #ffffff;
+  border: 1.5px solid #0d1017;
+  border-radius: 12px;
+  box-shadow: 0 3px 0 #0d1017;
+  color: #0d1017;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, background-color 0.15s ease;
+}
+
+.pink-nav a:hover,
+.pink-nav-btn:hover {
+  background: #f5f5f7;
+  text-decoration: none;
+}
+
+.pink-nav a:active,
+.pink-nav-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #0d1017;
+}
+
+.pink-nav a.is-nav-primary {
+  background: #0d1017;
+  color: #f9a8d4;
+}
+
+.pink-nav a.is-nav-primary:hover {
+  background: #1b202c;
+}
+
+.pink-nav :focus-visible {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+.nav-diamond {
+  display: none;
+}
+
 /* APT Command Bar Header (Option 02) */
 .apt-nav {
   position: sticky;
@@ -223,6 +310,15 @@ h3,
   padding: 36px 0 30px;
 }
 
+.apt-hero-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  margin-bottom: 18px;
+}
+
 .apt-hero h1 {
   font-family: var(--font-display);
   font-size: clamp(2rem, 4.4vw, 2.75rem);
@@ -239,7 +335,49 @@ h3,
 .apt-sub {
   color: var(--muted);
   font-size: 0.98rem;
-  margin-bottom: 18px;
+  margin-bottom: 0;
+}
+
+.coffee-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 6px 18px;
+  background: #ffdd00;
+  color: #0d0c22;
+  font-family: "Cookie", cursive;
+  font-size: 1.55rem;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  line-height: 1;
+  border: 1.5px solid #0d0c22;
+  box-shadow: 0 3px 0 #c9a400;
+  border-radius: 14px;
+}
+
+[data-theme="light"] .coffee-btn {
+  border-color: #0d1017;
+  box-shadow: 0 3px 0 #0d1017;
+}
+
+.coffee-btn:hover {
+  background: #ffe740;
+}
+
+.coffee-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #c9a400;
+}
+
+[data-theme="light"] .coffee-btn:active {
+  box-shadow: 0 1px 0 #0d1017;
+}
+
+.coffee-btn svg {
+  width: 18px;
+  height: 24px;
+  flex-shrink: 0;
 }
 
 .apt-bar {
@@ -247,10 +385,10 @@ h3,
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  padding: 8px;
+  padding: 10px;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: 18px;
 }
 
 .apt-bar code {
@@ -267,6 +405,8 @@ h3,
 .apt-specs {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
   gap: 8px 20px;
   margin-top: 12px;
   font-family: var(--font-mono);
@@ -277,8 +417,7 @@ h3,
 
 /* Compact Dock Banner Header (Option 05) */
 .dock-banner {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 100;
   background: var(--surface);
   border-bottom: 2px solid var(--accent-label);
@@ -488,18 +627,26 @@ h3,
 .btn-primary {
   background: var(--accent);
   color: var(--accent-text);
-  border: 1.5px solid var(--ink);
-  box-shadow: 0 2px 0 var(--ink);
+  border: 1.5px solid var(--btn-border);
+  box-shadow: 0 3px 0 var(--btn-lip);
+  border-radius: 14px;
 }
 
 .btn-primary:hover {
   background: var(--accent-hover);
 }
 
+.btn-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--btn-lip);
+}
+
 .btn-secondary {
   background: var(--surface-elevated);
-  border-color: var(--border);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 3px 0 var(--btn-sec-lip);
   color: var(--text);
+  border-radius: 14px;
 }
 
 .btn-secondary:hover {
@@ -507,10 +654,16 @@ h3,
   border-color: var(--border-strong);
 }
 
+.btn-secondary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--btn-sec-lip);
+}
+
 .btn-ghost {
   background: transparent;
-  border-color: var(--border);
+  border: 1.5px solid var(--border);
   color: var(--text-secondary);
+  border-radius: 14px;
 }
 
 .btn-ghost:hover {
@@ -1245,44 +1398,79 @@ h3,
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 20px;
+  justify-content: space-between;
+  gap: 18px 22px;
   margin-bottom: 24px;
 }
 
+.depiction-identity {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
 .depiction-hero .tweak-icon {
-  width: 84px;
-  height: 84px;
-  border-radius: 19px;
+  width: 72px;
+  height: 72px;
+  border-radius: 17px;
+  flex-shrink: 0;
 }
 
 .depiction-heading {
-  flex: 1 1 260px;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .depiction-heading h1 {
-  font-size: clamp(1.8rem, 3.2vw, 2.3rem);
+  font-size: clamp(1.6rem, 3.2vw, 2.2rem);
   font-weight: 800;
   letter-spacing: -0.03em;
-  line-height: 1.1;
+  line-height: 1.08;
 }
 
 .depiction-subtitle {
   color: var(--text-secondary);
-  font-size: 0.98rem;
-  margin-top: 6px;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  margin-top: 5px;
 }
 
 .depiction-quickmeta {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  flex-wrap: nowrap;
+  gap: 6px;
   margin-top: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.depiction-quickmeta::-webkit-scrollbar {
+  display: none;
+}
+
+.depiction-quickmeta .tag {
+  padding: 3px 9px;
+  font-size: 0.72rem;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .depiction-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  max-width: 340px;
+}
+
+.depiction-actions .btn {
+  width: 100%;
+}
+
+.depiction-actions .btn-full {
+  grid-column: 1 / -1;
 }
 
 .depiction-banner {
@@ -1438,10 +1626,9 @@ h3,
   font-size: 0.9rem;
 }
 
-/* Sticky Info Sidebar */
+/* Info Sidebar (locked in place, does not follow scroll) */
 .info-sidebar {
-  position: sticky;
-  top: 84px;
+  position: static;
 }
 
 .top-media-row {
@@ -1540,6 +1727,11 @@ h3,
   padding: 28px 0 36px;
   color: var(--muted);
   font-size: 0.86rem;
+}
+
+.site-footer code {
+  font-family: inherit;
+  font-size: inherit;
 }
 
 .footer-inner {
@@ -1645,6 +1837,89 @@ h3,
     margin-left: 0;
     width: 100%;
     text-align: center;
+  }
+}
+
+@media (max-width: 680px) {
+  .pink-nav-inner {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 5px;
+    padding: 8px 10px;
+    min-height: 52px;
+  }
+
+  .pink-nav-center {
+    flex-wrap: nowrap;
+    gap: 5px;
+  }
+
+  .pink-nav a,
+  .pink-nav-btn {
+    min-height: 36px;
+    padding: 0 9px;
+    font-size: 0.75rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 0 #0d1017;
+    white-space: nowrap;
+  }
+
+  .apt-bar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .apt-bar code {
+    grid-column: 1 / 3;
+    min-width: 0;
+    flex: none;
+    padding: 6px 8px;
+    font-size: 0.78rem;
+  }
+
+  .apt-bar [data-copy-url] {
+    grid-column: 3 / 4;
+    width: 100%;
+  }
+
+  .apt-bar a.btn-primary {
+    width: 100%;
+  }
+
+  .filter-group {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    min-width: 0;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+
+  .filter-group::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-btn {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+
+  .depiction-actions {
+    max-width: none;
   }
 }
 

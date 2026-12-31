@@ -15,45 +15,41 @@
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="dock-banner">
-    <div class="container narrow dock-inner">
-      <div class="dock-brand">
-        <a class="dock-title" href="../index.html">tenchiift<span>/repo</span></a>
-        <div class="dock-sub">iOS 12 rootful &middot; iphoneos-arm</div>
+  <header class="pink-nav">
+    <nav class="pink-nav-inner" aria-label="Primary">
+      <a href="https://github.com/tenchiift" target="_blank" rel="noopener">tenchiift</a>
+      <div class="pink-nav-center">
+        <a href="../index.html#packages">Packages (4)</a>
+        <a href="../index.html#install">Add Repo</a>
       </div>
-
-      <div class="dock-actions">
-        <a class="btn btn-secondary btn-sm" href="../index.html#packages">Packages</a>
-        <a class="btn btn-primary btn-sm" href="sileo://source/https://tenchiift.github.io/">Sileo</a>
-        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
-          </svg>
-          <span data-theme-label>Light</span>
-        </button>
-      </div>
-    </div>
+      <button type="button" class="pink-nav-btn" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+        <span data-theme-label>Light</span>
+      </button>
+    </nav>
   </header>
 
   <main id="main" class="container">
     <a class="breadcrumb" href="../index.html#packages">&larr; Back to packages</a>
 
     <section class="depiction-hero">
-      <img class="tweak-icon" src="../assets/lyra/icon.png" alt="Lyra icon" width="1024" height="1024" fetchpriority="high" />
-      <div class="depiction-heading">
-        <h1>Lyra</h1>
-        <p class="depiction-subtitle">Lightweight, live Home Screen layout editor for iOS 12+ with zero blur cost.</p>
-        <div class="depiction-quickmeta">
-          <span class="tag tag-accent">v1.0.0</span>
-          <span class="tag">iOS 12+</span>
-          <span class="tag">arm64 rootful</span>
-          <span class="tag">Open source</span>
+      <div class="depiction-identity">
+        <img class="tweak-icon" src="../assets/lyra/icon.png" alt="Lyra icon" width="1024" height="1024" fetchpriority="high" />
+        <div class="depiction-heading">
+          <h1>Lyra</h1>
+          <p class="depiction-subtitle">Lightweight, live Home Screen layout editor for iOS 12+ with zero blur cost.</p>
+          <div class="depiction-quickmeta">
+            <span class="tag tag-accent">v1.0.0</span>
+            <span class="tag">iOS 12+</span>
+            <span class="tag">arm64 rootful</span>
+            <span class="tag">Open source</span>
+          </div>
         </div>
       </div>
       <div class="depiction-actions">
-        <a class="btn btn-primary" href="sileo://source/https://tenchiift.github.io/">Add in Sileo</a>
-        <a class="btn btn-secondary" href="https://github.com/tenchiift/Lyra">GitHub</a>
+        <a class="btn btn-primary btn-sm" href="sileo://source/https://tenchiift.github.io/">Sileo</a>
+        <a class="btn btn-primary btn-sm" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://tenchiift.github.io/">Cydia</a>
+        <a class="btn btn-primary btn-sm" href="zbra://sources/add/https://tenchiift.github.io/">Zebra</a>
+        <a class="btn btn-secondary btn-sm btn-full" href="https://github.com/tenchiift/Lyra">GitHub</a>
       </div>
     </section>
 
@@ -173,13 +169,6 @@
               <dd>mobilesubstrate, preferenceloader, firmware (&gt;= 12.0)</dd>
             </div>
           </dl>
-
-          <div class="info-actions">
-            <a class="btn btn-primary" href="sileo://source/https://tenchiift.github.io/">Add Repo in Sileo</a>
-            <a class="btn btn-secondary" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://tenchiift.github.io/">Add Repo in Cydia</a>
-            <a class="btn btn-secondary" href="zbra://sources/add/https://tenchiift.github.io/">Add Repo in Zebra</a>
-            <button type="button" class="btn btn-ghost" data-copy-url="https://tenchiift.github.io/">Copy Repo URL</button>
-          </div>
         </div>
       </aside>
     </div>

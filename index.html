@@ -7,36 +7,52 @@
   <meta name="description" content="Personal APT repository for iOS 12 rootful jailbreak tweaks by tenchiift. Add to Sileo, Cydia, or Zebra." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Cookie&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
   <link rel="stylesheet" href="./assets/styles.css" />
   <script src="./assets/app.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="apt-nav">
-    <div class="container narrow apt-nav-inner">
-      <a class="apt-wm" href="./index.html">tenchiift</a>
-      <a class="apt-nav-link" href="#packages">Packages (4)</a>
-      <a class="apt-nav-link" href="#install">Add Repo</a>
-      <button type="button" class="theme-toggle apt-theme-btn" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+  <header class="pink-nav">
+    <nav class="pink-nav-inner" aria-label="Primary">
+      <a href="https://github.com/tenchiift" target="_blank" rel="noopener">tenchiift</a>
+      <div class="pink-nav-center">
+        <a href="#packages">Packages (4)</a>
+        <a href="#install">Add Repo</a>
+      </div>
+      <button type="button" class="pink-nav-btn" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
         <span data-theme-label>Light</span>
       </button>
-    </div>
+    </nav>
   </header>
 
   <main id="main">
     <section class="apt-hero">
       <div class="container narrow">
-        <h1>tenchiift<span>'s repo</span></h1>
-        <p class="apt-sub">Add this source URL to Sileo, Cydia, or Zebra.</p>
+        <div class="apt-hero-head">
+          <div>
+            <h1>tenchiift<span>'s repo</span></h1>
+            <p class="apt-sub">Add this source URL to Sileo, Cydia, or Zebra.</p>
+          </div>
+          <!-- TODO: Replace with your Buy Me a Coffee profile URL (e.g. https://buymeacoffee.com/tenchiift) -->
+          <a class="btn btn-sm coffee-btn" href="https://buymeacoffee.com/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 884 1279" fill="none" aria-hidden="true">
+              <path d="M188.803 324.488H122.404C68.6 324.488 25 368.088 25 421.892C25 475.696 68.6 519.296 122.404 519.296H165.432L218.234 1126.9C222.587 1176.99 264.513 1215.44 314.79 1215.44H569.21C619.487 1215.44 661.413 1176.99 665.766 1126.9L718.568 519.296H761.596C815.4 519.296 859 475.696 859 421.892C859 368.088 815.4 324.488 761.596 324.488H695.197L660.18 118.02C655.34 89.49 630.6 68.6 601.66 68.6H282.34C253.4 68.6 228.66 89.49 223.82 118.02L188.803 324.488Z" fill="#FFFFFF" stroke="#0D0C22" stroke-width="64" stroke-linejoin="round"/>
+              <path d="M238 560H646L605 1098C603.2 1122.5 582.8 1141.5 558.2 1141.5H325.8C301.2 1141.5 280.8 1122.5 279 1098L238 560Z" fill="#FFDD00"/>
+              <path d="M126 324H758" stroke="#0D0C22" stroke-width="58" stroke-linecap="round"/>
+              <path d="M150 519H734" stroke="#0D0C22" stroke-width="58" stroke-linecap="round"/>
+            </svg>
+            <span>Buy me a coffee</span>
+          </a>
+        </div>
 
         <div class="apt-bar">
           <code>https://tenchiift.github.io/</code>
           <button type="button" class="btn btn-secondary btn-sm" data-copy-url="https://tenchiift.github.io/">Copy</button>
           <a class="btn btn-primary btn-sm" href="sileo://source/https://tenchiift.github.io/">Sileo</a>
-          <a class="btn btn-secondary btn-sm" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://tenchiift.github.io/">Cydia</a>
-          <a class="btn btn-secondary btn-sm" href="zbra://sources/add/https://tenchiift.github.io/">Zebra</a>
+          <a class="btn btn-primary btn-sm" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://tenchiift.github.io/">Cydia</a>
+          <a class="btn btn-primary btn-sm" href="zbra://sources/add/https://tenchiift.github.io/">Zebra</a>
         </div>
 
         <div class="apt-specs">
