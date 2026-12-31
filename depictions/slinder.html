@@ -1,85 +1,159 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Slinder</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: #000;
-      color: #f2f2f2;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
-      padding: 20px;
-      line-height: 1.5;
-    }
-    .wrap { max-width: 520px; margin: 0 auto; }
-    h1 { font-size: 26px; font-weight: 800; }
-    .ver { color: #888; font-size: 13px; margin-bottom: 18px; }
-    .section {
-      background: #0e0e0e;
-      border: 1px solid #242424;
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 14px;
-    }
-    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.6px; color: #8c8c8c; margin-bottom: 10px; }
-    ul { padding-left: 18px; font-size: 14px; color: #d8d8d8; }
-    li { margin-bottom: 6px; }
-    a { color: #fff; }
-  </style>
+  <title>Slinder | tenchiift's Repo</title>
+  <meta name="description" content="Customizable minimal volume HUD for iOS 12 with Normal, Side, and compact Status Bar modes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <script src="../assets/app.js" defer></script>
 </head>
 <body>
-  <div class="wrap">
-    <h1>Slinder</h1>
-    <div class="ver">v1.0.0 &middot; iOS 12+ (arm64, rootful)</div>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-    <div class="section">
-      <h2>Description</h2>
-      <p style="font-size:14px;color:#d8d8d8;">
-        Customizable minimal volume HUD for iOS 12 with <strong>Normal</strong>, <strong>Side</strong>, and compact <strong>Status Bar</strong> modes, adaptive foreground colors, and adjustable shadow opacity.
-      </p>
-    </div>
+  <header class="dock-banner">
+    <div class="container narrow dock-inner">
+      <div class="dock-brand">
+        <a class="dock-title" href="../index.html">tenchiift<span>/repo</span></a>
+        <div class="dock-sub">iOS 12 rootful &middot; iphoneos-arm</div>
+      </div>
 
-    <div class="section">
-      <h2>Features</h2>
-      <ul>
-        <li><strong>3 HUD Modes:</strong> Normal horizontal card, Side vertical bar, and compact Status Bar HUD (keeps Time &amp; Battery visible).</li>
-        <li><strong>Adaptive Status Bar Color:</strong> Automatically switches between white and dark icons/slider to match the active app or wallpaper.</li>
-        <li><strong>Shadow Opacity Slider:</strong> Fine-tune readability on light or dark backgrounds.</li>
-        <li><strong>Cross-Process Sync:</strong> Kernel Darwin bitmask sync hides app status bar items cleanly with zero flicker during App &harr; Home transitions.</li>
-        <li><strong>Lock Screen Support:</strong> Secure elevated overlay window works reliably on Lock Screen, Home Screen, and inside apps.</li>
-        <li><strong>Full Customization:</strong> Colors via <code>libcolorpicker</code>, blur/overlay, corner radius, positioning, indicators, animations, OLED mode, haptics, and JSON preset import/export.</li>
-      </ul>
+      <div class="dock-actions">
+        <a class="btn btn-secondary btn-sm" href="../index.html#packages">Packages</a>
+        <a class="btn btn-primary btn-sm" href="sileo://source/https://tenchiift.github.io/">Sileo</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <span data-theme-label>Light</span>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <div class="section">
-      <h2>Dependencies</h2>
-      <p style="font-size:13px;color:#d8d8d8;">
-        <code>mobilesubstrate</code>, <code>preferenceloader</code>, <code>org.thebigboss.libcolorpicker</code>
-      </p>
-    </div>
+  <main id="main" class="container">
+    <a class="breadcrumb" href="../index.html#packages">&larr; Back to packages</a>
 
-    <div class="section">
-      <h2>Conflicts</h2>
-      <p style="font-size:13px;color:#d8d8d8;">
-        <code>org.fwdr.sonus</code>, <code>es.ubikstyl.sonus12</code>, <code>hi.my.name.is.ubik.sonus13</code>
-      </p>
-    </div>
+    <section class="depiction-hero">
+      <div class="tweak-icon tweak-icon-fallback" aria-hidden="true">S</div>
+      <div class="depiction-heading">
+        <h1>Slinder</h1>
+        <p class="depiction-subtitle">Customizable minimal volume HUD for iOS 12 with Normal, Side, and compact Status Bar modes.</p>
+        <div class="depiction-quickmeta">
+          <span class="tag tag-accent">v1.0.0</span>
+          <span class="tag">iOS 12+</span>
+          <span class="tag">arm64 rootful</span>
+          <span class="tag">System</span>
+        </div>
+      </div>
+      <div class="depiction-actions">
+        <a class="btn btn-primary" href="sileo://source/https://tenchiift.github.io/">Add in Sileo</a>
+      </div>
+    </section>
 
-    <div class="section">
-      <h2>Changelog</h2>
-      <ul>
-        <li><strong>1.0.0:</strong> Initial stripped release build for iOS 12 rootful (<code>iphoneos-arm</code>).</li>
-      </ul>
-    </div>
+    <div class="depiction-grid">
+      <div>
+        <section class="detail-card">
+          <h2>Screenshots</h2>
+          <div class="shot-placeholder">Screenshots have not been uploaded for Slinder yet.</div>
+        </section>
 
-    <div class="section">
-      <h2>Credits</h2>
-      <p style="font-size:13px;color:#a0a0a0;">
-        Created by tenchiift.
-      </p>
+        <section class="detail-card">
+          <h2>Description</h2>
+          <p>Customizable minimal volume HUD for iOS 12 with <strong>Normal</strong>, <strong>Side</strong>, and compact <strong>Status Bar</strong> modes, adaptive foreground colors, and adjustable shadow opacity.</p>
+        </section>
+
+        <section class="detail-card" id="features">
+          <h2>Features</h2>
+          <ul class="feature-list">
+            <li><strong>3 HUD Modes:</strong> Normal horizontal card, Side vertical bar, and compact Status Bar HUD (keeps Time and Battery visible).</li>
+            <li><strong>Adaptive Status Bar Color:</strong> Automatically switches between white and dark icons and slider to match the active app or wallpaper.</li>
+            <li><strong>Shadow Opacity Slider:</strong> Fine-tune readability on light or dark backgrounds.</li>
+            <li><strong>Cross-Process Sync:</strong> Kernel Darwin bitmask sync hides app status bar items cleanly with zero flicker during App and Home transitions.</li>
+            <li><strong>Lock Screen Support:</strong> Secure elevated overlay window works reliably on Lock Screen, Home Screen, and inside apps.</li>
+            <li><strong>Full Customization:</strong> Colors via <code>libcolorpicker</code>, blur/overlay, corner radius, positioning, indicators, animations, OLED mode, haptics, and JSON preset import/export.</li>
+          </ul>
+        </section>
+
+        <section class="detail-card">
+          <h2>Conflicts</h2>
+          <p><code>org.fwdr.sonus</code>, <code>es.ubikstyl.sonus12</code>, <code>hi.my.name.is.ubik.sonus13</code></p>
+        </section>
+
+        <section class="detail-card" id="changelog">
+          <h2>Changelog</h2>
+          <ul class="feature-list">
+            <li><strong>1.0.0:</strong> Initial stripped release build for iOS 12 rootful (<code>iphoneos-arm</code>).</li>
+          </ul>
+        </section>
+
+        <section class="detail-card">
+          <h2>Credits</h2>
+          <p>Created by tenchiift.</p>
+        </section>
+      </div>
+
+      <aside class="info-sidebar">
+        <div class="detail-card">
+          <h2>Package Info</h2>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Bundle ID</dt>
+              <dd>com.tenchii.slinder</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Version</dt>
+              <dd>1.0.0</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Author</dt>
+              <dd>tenchiift</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Section</dt>
+              <dd>Tweaks</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Architecture</dt>
+              <dd>iphoneos-arm</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Download Size</dt>
+              <dd>28 KB</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Installed Size</dt>
+              <dd>204 KB</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Depends</dt>
+              <dd>mobilesubstrate, preferenceloader, org.thebigboss.libcolorpicker, firmware (&gt;= 12.0)</dd>
+            </div>
+          </dl>
+
+          <div class="info-actions">
+            <a class="btn btn-primary" href="sileo://source/https://tenchiift.github.io/">Add Repo in Sileo</a>
+            <a class="btn btn-secondary" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://tenchiift.github.io/">Add Repo in Cydia</a>
+            <a class="btn btn-secondary" href="zbra://sources/add/https://tenchiift.github.io/">Add Repo in Zebra</a>
+            <button type="button" class="btn btn-ghost" data-copy-url="https://tenchiift.github.io/">Copy Repo URL</button>
+          </div>
+        </div>
+      </aside>
     </div>
-  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>tenchiift &middot; <code>com.tenchii.slinder</code></div>
+      <div class="footer-links">
+        <a href="../index.html">Repo Home</a>
+        <a href="./slinder.json">Sileo JSON</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

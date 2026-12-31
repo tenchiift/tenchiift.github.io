@@ -1,68 +1,208 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ArtView</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: #000;
-      color: #f2f2f2;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
-      padding: 20px;
-      line-height: 1.5;
-    }
-    .wrap { max-width: 520px; margin: 0 auto; }
-    h1 { font-size: 26px; font-weight: 800; }
-    .ver { color: #888; font-size: 13px; margin-bottom: 18px; }
-    .section {
-      background: #0e0e0e;
-      border: 1px solid #242424;
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 14px;
-    }
-    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.6px; color: #8c8c8c; margin-bottom: 10px; }
-    ul { padding-left: 18px; font-size: 14px; color: #d8d8d8; }
-    li { margin-bottom: 6px; }
-    a { color: #fff; }
-  </style>
+  <title>ArtView | tenchiift's Repo</title>
+  <meta name="description" content="Unified iOS 12 Lock Screen with bold clock/date header and customizable foobar2000-style .fbskin Now Playing view." />
+  <link rel="icon" type="image/png" href="../assets/artview/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <script src="../assets/app.js" defer></script>
 </head>
 <body>
-  <div class="wrap">
-    <h1>ArtView</h1>
-    <div class="ver">v1.0.0 &middot; iOS 12.0 &ndash; 12.5.8 (arm64, rootful)</div>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-    <div class="section">
-      <h2>Description</h2>
-      <p style="font-size:14px;color:#d8d8d8;">
-        Unified iOS 12 Lock Screen replacing Speculum with a bold clock/date header and a customizable foobar2000-style Now Playing view when artwork is active.
-      </p>
+  <header class="dock-banner">
+    <div class="container narrow dock-inner">
+      <div class="dock-brand">
+        <a class="dock-title" href="../index.html">tenchiift<span>/repo</span></a>
+        <div class="dock-sub">iOS 12 rootful &middot; iphoneos-arm</div>
+      </div>
+
+      <div class="dock-actions">
+        <a class="btn btn-secondary btn-sm" href="../index.html#packages">Packages</a>
+        <a class="btn btn-primary btn-sm" href="sileo://source/https://tenchiift.github.io/">Sileo</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <span data-theme-label>Light</span>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <div class="section">
-      <h2>Features</h2>
-      <ul>
-        <li>Native 2-page horizontal swipe: Normal Lock Screen (left) &harr; ArtView (center) &harr; Camera (right).</li>
-        <li>Supports <code>.fbskin</code> themes with a built-in Settings skin importer (bring your own skins).</li>
-        <li>Disable Stock Media Player option &amp; Axon layout compatibility (prevents vertical icon stretching).</li>
-        <li>Universal <code>MediaRemote.framework</code> support (foobar2000, Apple Music, Spotify, etc.).</li>
-      </ul>
+  <main id="main" class="container">
+    <a class="breadcrumb" href="../index.html#packages">&larr; Back to packages</a>
+
+    <section class="depiction-hero">
+      <img class="tweak-icon" src="../assets/artview/icon.png" alt="ArtView icon" width="512" height="512" fetchpriority="high" />
+      <div class="depiction-heading">
+        <h1>ArtView</h1>
+        <p class="depiction-subtitle">Unified iOS 12 Lock Screen with bold clock/date header and foobar2000-style <code>.fbskin</code> Now Playing view.</p>
+        <div class="depiction-quickmeta">
+          <span class="tag tag-accent">v1.0.0</span>
+          <span class="tag">iOS 12.0 to 12.5.8</span>
+          <span class="tag">arm64 rootful</span>
+          <span class="tag">Tweaks</span>
+        </div>
+      </div>
+      <div class="depiction-actions">
+        <a class="btn btn-primary" href="sileo://source/https://tenchiift.github.io/">Add in Sileo</a>
+        <a class="btn btn-secondary" href="https://github.com/tenchiift/ArtView">GitHub</a>
+      </div>
+    </section>
+
+    <div class="depiction-grid">
+      <div>
+        <section class="detail-card" id="screenshots">
+          <h2>Screenshots</h2>
+          <div class="screenshot-strip">
+            <button
+              type="button"
+              class="shot-btn"
+              data-lightbox-src="../assets/artview/01-hero.jpg"
+              data-lightbox-alt="ArtView Lock Screen Now Playing view on iPhone 5s"
+            >
+              <img src="../assets/artview/01-hero.jpg" alt="ArtView Lock Screen Now Playing view on iPhone 5s" width="1817" height="2272" />
+            </button>
+            <button
+              type="button"
+              class="shot-btn"
+              data-lightbox-src="../assets/artview/02-swipe.jpg"
+              data-lightbox-alt="ArtView native 2-page horizontal swipe layout"
+            >
+              <img src="../assets/artview/02-swipe.jpg" alt="ArtView native 2-page horizontal swipe layout" width="1817" height="2272" loading="lazy" />
+            </button>
+            <button
+              type="button"
+              class="shot-btn"
+              data-lightbox-src="../assets/artview/03-fbskin.jpg"
+              data-lightbox-alt="ArtView fbskin theme support preview"
+            >
+              <img src="../assets/artview/03-fbskin.jpg" alt="ArtView fbskin theme support preview" width="1817" height="2272" loading="lazy" />
+            </button>
+            <button
+              type="button"
+              class="shot-btn"
+              data-lightbox-src="../assets/artview/04-settings.jpg"
+              data-lightbox-alt="ArtView Settings panel and options"
+            >
+              <img src="../assets/artview/04-settings.jpg" alt="ArtView Settings panel and options" width="1817" height="2272" loading="lazy" />
+            </button>
+          </div>
+        </section>
+
+        <section class="detail-card">
+          <h2>Description</h2>
+          <p>ArtView replaces Speculum on iOS 12 with a bold clock and date header paired with a customizable foobar2000-style Now Playing view when album artwork is active.</p>
+        </section>
+
+        <section class="detail-card">
+          <h2>Features</h2>
+          <ul class="feature-list">
+            <li>Native 2-page horizontal swipe: Normal Lock Screen (left), ArtView (center), and Camera (right).</li>
+            <li>Supports <code>.fbskin</code> themes with a built-in Settings skin importer (bring your own skins).</li>
+            <li>Disable Stock Media Player option and Axon layout compatibility (prevents vertical icon stretching).</li>
+            <li>Universal <code>MediaRemote.framework</code> support (foobar2000, Apple Music, Spotify, and more).</li>
+          </ul>
+        </section>
+
+        <section class="detail-card" id="changelog">
+          <h2>Changelog</h2>
+          <ul class="feature-list">
+            <li><strong>1.0.0:</strong> Initial public release. Debug logging disabled, stripped release binary.</li>
+          </ul>
+        </section>
+
+        <section class="detail-card">
+          <h2>Credits</h2>
+          <p>Created by tenchiift. Source and showcase links available via <a href="https://github.com/tenchiift/ArtView" style="text-decoration: underline;">GitHub</a>.</p>
+        </section>
+      </div>
+
+      <aside class="info-sidebar">
+        <div class="detail-card">
+          <h2>Package Info</h2>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Bundle ID</dt>
+              <dd>com.tenchii.artview</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Version</dt>
+              <dd>1.0.0</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Author</dt>
+              <dd>tenchiift</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Section</dt>
+              <dd>Tweaks</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Architecture</dt>
+              <dd>iphoneos-arm</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Download Size</dt>
+              <dd>51 KB</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Installed Size</dt>
+              <dd>248 KB</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Depends</dt>
+              <dd>mobilesubstrate, preferenceloader, firmware (&gt;= 12.0)</dd>
+            </div>
+          </dl>
+
+          <div class="info-actions">
+            <a class="btn btn-primary" href="sileo://source/https://tenchiift.github.io/">Add Repo in Sileo</a>
+            <a class="btn btn-secondary" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://tenchiift.github.io/">Add Repo in Cydia</a>
+            <a class="btn btn-secondary" href="zbra://sources/add/https://tenchiift.github.io/">Add Repo in Zebra</a>
+            <button type="button" class="btn btn-ghost" data-copy-url="https://tenchiift.github.io/">Copy Repo URL</button>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <h2>Live Demo</h2>
+          <div class="demo-media">
+            <img src="../assets/artview/showcase.gif" alt="Animated demo of ArtView on iOS 12 Lock Screen" width="420" height="525" loading="lazy" />
+          </div>
+        </div>
+      </aside>
     </div>
+  </main>
 
-    <div class="section">
-      <h2>Changelog</h2>
-      <ul>
-        <li><strong>1.0.0:</strong> Initial public release. Debug logging disabled, stripped release binary.</li>
-      </ul>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>tenchiift &middot; <code>com.tenchii.artview</code></div>
+      <div class="footer-links">
+        <a href="../index.html">Repo Home</a>
+        <a href="https://github.com/tenchiift/ArtView">GitHub</a>
+        <a href="./artview.json">Sileo JSON</a>
+      </div>
     </div>
+  </footer>
 
-    <div class="section">
-      <h2>Credits</h2>
-      <p style="font-size:13px;color:#a0a0a0;">
-        Created by tenchiift. 100% original code and assets.
-      </p>
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+    <div class="lightbox-bar">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+      <button type="button" id="lightbox-close" class="btn btn-ghost btn-sm" aria-label="Close screenshot viewer">Close</button>
+    </div>
+    <div class="lightbox-img-wrap">
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+    <div class="lightbox-controls">
+      <button type="button" id="lightbox-prev" class="btn btn-ghost btn-sm">Previous</button>
+      <button type="button" id="lightbox-next" class="btn btn-ghost btn-sm">Next</button>
     </div>
   </div>
 </body>

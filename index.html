@@ -1,94 +1,220 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>tenchiift's Repo</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: #000;
-      color: #f5f5f5;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .card {
-      width: 100%;
-      max-width: 440px;
-      background: #0e0e0e;
-      border: 1px solid #242424;
-      border-radius: 20px;
-      padding: 28px 24px;
-    }
-    h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
-    .sub { color: #8c8c8c; font-size: 14px; margin-top: 6px; margin-bottom: 22px; }
-    .btn {
-      display: block;
-      width: 100%;
-      text-align: center;
-      text-decoration: none;
-      padding: 13px 16px;
-      border-radius: 12px;
-      font-weight: 600;
-      font-size: 15px;
-      margin-bottom: 10px;
-      transition: opacity 0.15s ease;
-    }
-    .btn:hover { opacity: 0.85; }
-    .primary { background: #fff; color: #000; }
-    .secondary { background: #1c1c1e; color: #fff; border: 1px solid #2c2c2e; }
-    .pkg {
-      margin-top: 22px;
-      padding-top: 18px;
-      border-top: 1px solid #222;
-    }
-    .pkg-title { font-size: 16px; font-weight: 700; }
-    .pkg-meta { color: #8c8c8c; font-size: 13px; margin: 4px 0 12px; }
-    .pkg a { color: #fff; font-size: 13px; text-decoration: underline; }
-    .footer { margin-top: 20px; color: #666; font-size: 12px; text-align: center; }
-    .footer a { color: #999; text-decoration: none; }
-  </style>
+  <title>tenchiift/repo: iOS 12 Jailbreak Tweaks</title>
+  <meta name="description" content="Personal APT repository for iOS 12 rootful jailbreak tweaks by tenchiift. Add to Sileo, Cydia, or Zebra." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script src="./assets/app.js" defer></script>
 </head>
 <body>
-  <div class="card">
-    <h1>tenchiift</h1>
-    <p class="sub">Personal APT repository for iOS 12 rootful jailbreak tweaks.</p>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-    <a class="btn primary" href="sileo://source/https://tenchiift.github.io/">Add to Sileo</a>
-    <a class="btn secondary" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://tenchiift.github.io/">Add to Cydia</a>
-    <a class="btn secondary" href="zbra://sources/add/https://tenchiift.github.io/">Add to Zebra</a>
-
-    <div class="pkg">
-      <div class="pkg-title">Slinder &middot; v1.0.0</div>
-      <div class="pkg-meta">Customizable minimal volume HUD for iOS 12 with Normal, Side, and compact Status Bar modes, adaptive colors, and shadow opacity control.</div>
-      <a href="./depictions/slinder.html">View Depiction</a>
+  <header class="apt-nav">
+    <div class="container narrow apt-nav-inner">
+      <a class="apt-wm" href="./index.html">tenchiift</a>
+      <a class="apt-nav-link" href="#packages">Packages (4)</a>
+      <a class="apt-nav-link" href="#install">Add Repo</a>
+      <button type="button" class="theme-toggle apt-theme-btn" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+        <span data-theme-label>Light</span>
+      </button>
     </div>
+  </header>
 
-    <div class="pkg">
-      <div class="pkg-title">Tick &middot; v1.0.1</div>
-      <div class="pkg-meta">Clean, zero-flicker Lock Screen clock customizer with iOS 26-style live on-screen editing, drag-to-resize, shortform date, and wallpaper blur.</div>
-      <a href="./depictions/tick.html">View Depiction</a>
-    </div>
+  <main id="main">
+    <section class="apt-hero">
+      <div class="container narrow">
+        <h1>tenchiift<span>'s repo</span></h1>
+        <p class="apt-sub">Add this source URL to Sileo, Cydia, or Zebra.</p>
 
-    <div class="pkg">
-      <div class="pkg-title">Lyra &middot; v1.0.0</div>
-      <div class="pkg-meta">Lightweight, live Home Screen layout editor for iOS 12+. Zero blur, draggable panel, 4 target modes, and inline welcome text.</div>
-      <a href="./depictions/lyra.html">View Depiction</a>
-    </div>
+        <div class="apt-bar">
+          <code>https://tenchiift.github.io/</code>
+          <button type="button" class="btn btn-secondary btn-sm" data-copy-url="https://tenchiift.github.io/">Copy</button>
+          <a class="btn btn-primary btn-sm" href="sileo://source/https://tenchiift.github.io/">Sileo</a>
+          <a class="btn btn-secondary btn-sm" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://tenchiift.github.io/">Cydia</a>
+          <a class="btn btn-secondary btn-sm" href="zbra://sources/add/https://tenchiift.github.io/">Zebra</a>
+        </div>
 
-    <div class="pkg">
-      <div class="pkg-title">ArtView &middot; v1.0.0</div>
-      <div class="pkg-meta">Unified iOS 12 Lock Screen with bold clock/date, foobar2000-style .fbskin Now Playing view, native 2-page swipe, and Axon compatibility.</div>
-      <a href="./depictions/artview.html">View Depiction</a>
-    </div>
+        <div class="apt-specs">
+          <span>ARCH: iphoneos-arm</span>
+          <span>SUITE: stable</span>
+          <span>COMPONENT: main</span>
+          <span>IOS: 12.0+</span>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="packages">
+      <div class="container narrow">
+        <div class="section-head">
+          <div>
+            <h2>Packages</h2>
+            <p id="catalog-status" aria-live="polite">Showing 4 of 4 packages</p>
+          </div>
+        </div>
 
-    <div class="footer">
-      <code>https://tenchiift.github.io/</code>
+        <div class="catalog-controls">
+          <div class="filter-group" role="group" aria-label="Filter packages by category">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="lock-screen" aria-pressed="false">Lock Screen</button>
+            <button type="button" class="filter-btn" data-filter="home-screen" aria-pressed="false">Home Screen</button>
+            <button type="button" class="filter-btn" data-filter="system" aria-pressed="false">System</button>
+          </div>
+
+          <div class="search-wrap">
+            <label class="sr-only" for="pkg-search">Search packages</label>
+            <input
+              id="pkg-search"
+              class="search-input"
+              type="search"
+              placeholder="Search tweaks"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div class="pkg-rows" role="list">
+          <article
+            class="pkg-row"
+            role="listitem"
+            data-package-card
+            data-category="lock-screen"
+            data-search="artview com.tenchii.artview lock screen now playing fbskin speculum axon media remote"
+          >
+            <img class="tweak-icon" src="./assets/artview/icon.png" alt="ArtView icon" width="512" height="512" fetchpriority="high" />
+            <div class="pkg-row-body">
+              <div class="pkg-row-title-line">
+                <h3>ArtView</h3>
+                <span class="pkg-row-ver">v1.0.0</span>
+              </div>
+              <p class="pkg-row-desc">Lock Screen clock/date header and foobar2000-style <code>.fbskin</code> Now Playing view with 2-page swipe and Axon compatibility.</p>
+              <div class="pkg-row-meta">
+                <span>Lock Screen</span>
+                <span>51 KB</span>
+                <span class="pkg-id">com.tenchii.artview</span>
+              </div>
+            </div>
+            <a class="btn btn-secondary btn-sm pkg-row-action" href="./depictions/artview.html">View</a>
+          </article>
+
+          <article
+            class="pkg-row"
+            role="listitem"
+            data-package-card
+            data-category="home-screen"
+            data-search="lyra com.tenchii.lyra home screen layout editor grid dock folder welcome text"
+          >
+            <img class="tweak-icon" src="./assets/lyra/icon.png" alt="Lyra icon" width="1024" height="1024" />
+            <div class="pkg-row-body">
+              <div class="pkg-row-title-line">
+                <h3>Lyra</h3>
+                <span class="pkg-row-ver">v1.0.0</span>
+              </div>
+              <p class="pkg-row-desc">Lightweight live Home Screen layout editor with zero blur, 4 target modes, and inline welcome text.</p>
+              <div class="pkg-row-meta">
+                <span>Home Screen</span>
+                <span>39 KB</span>
+                <span class="pkg-id">com.tenchii.lyra</span>
+              </div>
+            </div>
+            <a class="btn btn-secondary btn-sm pkg-row-action" href="./depictions/lyra.html">View</a>
+          </article>
+
+          <article
+            class="pkg-row"
+            role="listitem"
+            data-package-card
+            data-category="lock-screen"
+            data-search="tick com.tenchii.reticalive lock screen clock customizer resize shortform date wallpaper blur axon"
+          >
+            <img class="tweak-icon" src="./assets/tick/icon.png" alt="Tick icon" width="512" height="512" />
+            <div class="pkg-row-body">
+              <div class="pkg-row-title-line">
+                <h3>Tick</h3>
+                <span class="pkg-row-ver">v1.0.1</span>
+              </div>
+              <p class="pkg-row-desc">Zero-flicker Lock Screen clock customizer with live editing, resize handles, shortform date, and wallpaper blur.</p>
+              <div class="pkg-row-meta">
+                <span>Lock Screen</span>
+                <span>5.0 MB</span>
+                <span class="pkg-id">com.tenchii.reticalive</span>
+              </div>
+            </div>
+            <a class="btn btn-secondary btn-sm pkg-row-action" href="./depictions/tick.html">View</a>
+          </article>
+
+          <article
+            class="pkg-row"
+            role="listitem"
+            data-package-card
+            data-category="system"
+            data-search="slinder com.tenchii.slinder volume hud status bar side normal libcolorpicker oled"
+          >
+            <div class="tweak-icon tweak-icon-fallback" aria-hidden="true">S</div>
+            <div class="pkg-row-body">
+              <div class="pkg-row-title-line">
+                <h3>Slinder</h3>
+                <span class="pkg-row-ver">v1.0.0</span>
+              </div>
+              <p class="pkg-row-desc">Customizable minimal volume HUD for iOS 12 with Normal, Side, and compact Status Bar modes.</p>
+              <div class="pkg-row-meta">
+                <span>System</span>
+                <span>28 KB</span>
+                <span class="pkg-id">com.tenchii.slinder</span>
+              </div>
+            </div>
+            <a class="btn btn-secondary btn-sm pkg-row-action" href="./depictions/slinder.html">View</a>
+          </article>
+        </div>
+
+        <div id="catalog-empty" class="empty-state" hidden>
+          <h3>No matching packages</h3>
+          <p>Try a different tweak name, bundle ID, or switch back to all categories.</p>
+          <button type="button" class="btn btn-secondary btn-sm" id="reset-filters">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install">
+      <div class="container narrow">
+        <div class="install-panel">
+          <h3>Repository URL</h3>
+          <p>Copy and paste into Sileo, Cydia, or Zebra.</p>
+          <div class="repo-url-bar" style="max-width: none;">
+            <code>https://tenchiift.github.io/</code>
+            <button type="button" class="btn btn-secondary btn-sm" data-copy-url="https://tenchiift.github.io/">Copy URL</button>
+          </div>
+          <dl class="spec-list compact-spec">
+            <div class="spec-row">
+              <dt>Origin</dt>
+              <dd>tenchiift's Repo</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Architecture</dt>
+              <dd>iphoneos-arm</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Suite / Component</dt>
+              <dd>stable / main</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container narrow footer-inner">
+      <div>tenchiift &middot; <code>https://tenchiift.github.io/</code></div>
+      <div class="footer-links">
+        <a href="https://github.com/tenchiift">GitHub</a>
+        <a href="./Release">Release</a>
+        <a href="./Packages">Packages</a>
+      </div>
     </div>
-  </div>
+  </footer>
 </body>
 </html>
