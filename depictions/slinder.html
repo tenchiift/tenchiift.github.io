@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Slinder | tenchiift's Repo</title>
   <meta name="description" content="Customizable minimal volume HUD for iOS 12 with Normal, Side, and compact Status Bar modes." />
+  <link rel="icon" type="image/png" href="../assets/slinder/icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
@@ -46,7 +47,7 @@
 
     <section class="depiction-hero">
       <div class="depiction-identity">
-        <div class="tweak-icon tweak-icon-fallback" aria-hidden="true">S</div>
+        <img class="tweak-icon" src="../assets/slinder/icon.png" alt="Slinder icon" width="512" height="512" fetchpriority="high" />
         <div class="depiction-heading">
           <h1>Slinder</h1>
           <p class="depiction-subtitle">Customizable minimal volume HUD for iOS 12 with Normal, Side, and compact Status Bar modes.</p>
@@ -67,9 +68,18 @@
 
     <div class="depiction-grid">
       <div>
-        <section class="detail-card">
+        <section class="detail-card" id="screenshots">
           <h2>Screenshots</h2>
-          <div class="shot-placeholder">Screenshots have not been uploaded for Slinder yet.</div>
+          <div class="screenshot-strip">
+            <button
+              type="button"
+              class="shot-btn"
+              data-lightbox-src="../assets/slinder/settings.png"
+              data-lightbox-alt="Slinder Status Bar volume HUD and Slider settings"
+            >
+              <img src="../assets/slinder/settings.png" alt="Slinder Status Bar volume HUD and Slider settings" width="640" height="1136" loading="lazy" />
+            </button>
+          </div>
         </section>
 
         <section class="detail-card">
@@ -145,6 +155,13 @@
             </div>
           </dl>
         </div>
+
+        <div class="detail-card">
+          <h2>Live Demo</h2>
+          <div class="demo-media">
+            <video src="../assets/slinder/demo.mp4" autoplay loop muted playsinline controls width="640" height="1136" aria-label="Slinder volume HUD screen recording"></video>
+          </div>
+        </div>
       </aside>
     </div>
   </main>
@@ -158,5 +175,19 @@
       </div>
     </div>
   </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+    <div class="lightbox-bar">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+      <button type="button" id="lightbox-close" class="btn btn-ghost btn-sm" aria-label="Close screenshot viewer">Close</button>
+    </div>
+    <div class="lightbox-img-wrap">
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+    <div class="lightbox-controls">
+      <button type="button" id="lightbox-prev" class="btn btn-ghost btn-sm">Previous</button>
+      <button type="button" id="lightbox-next" class="btn btn-ghost btn-sm">Next</button>
+    </div>
+  </div>
 </body>
 </html>

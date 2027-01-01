@@ -1658,7 +1658,8 @@ h3,
   background: var(--surface-elevated);
 }
 
-.demo-media img {
+.demo-media img,
+.demo-media video {
   width: 100%;
   height: auto;
   display: block;
